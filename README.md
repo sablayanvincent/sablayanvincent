@@ -1,7 +1,5 @@
-## Second-year BSIT student with foundational knowledge of Python and C++. Experienced in
-developing research prototypes through teamwork and AI-assisted programming. Familiar with using
-AI tools to generate, understand, debug, and improve code. Eager to strengthen programming skills,
-gain practical experience, and learn new technologies.
+## Second-year BSIT student with foundational knowledge of Python and C++. 
+Experienced indeveloping research prototypes through teamwork and AI-assisted programming. Familiar with usingAI tools to generate, understand, debug, and improve code. Eager to strengthen programming skills, gain practical experience, and learn new technologies.
 
 
 <!--
