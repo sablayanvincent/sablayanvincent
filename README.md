@@ -1,4 +1,8 @@
-## Hi there 👋
+## Second-year BSIT student with foundational knowledge of Python and C++. Experienced in
+developing research prototypes through teamwork and AI-assisted programming. Familiar with using
+AI tools to generate, understand, debug, and improve code. Eager to strengthen programming skills,
+gain practical experience, and learn new technologies.
+
 
 <!--
 **sablayanvincent/sablayanvincent** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
